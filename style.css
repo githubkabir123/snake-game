@@ -1,0 +1,113 @@
+
+    @import url('https://fonts.googleapis.com/css2?family=Kablammo&display=swap');
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      height: 100vh;
+      background: url('snake-files/bg.jpg') center center/cover no-repeat;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      font-family: 'Kablammo', cursive;
+    }
+
+    .bord {
+      background: linear-gradient(to top, lime, orange);
+      width: 90vmin;
+      max-width: 500px;
+      height: 90vmin;
+      max-height: 500px;
+      border: 8px double red;
+      box-shadow: inset 0px 0px 15px 2px #000;
+      display: grid;
+      grid-template-columns: repeat(18, 1fr);
+      grid-template-rows: repeat(18, 1fr);
+      position: relative;
+    }
+
+    #scoreBox,
+    #highScoreBox {
+      position: absolute;
+      left: 10px;
+      color: #fff;
+      text-shadow: 2px 2px 4px black;
+      font-size: 1.5rem;
+    }
+
+    #highScoreBox {
+      top: 10px;
+    }
+
+    #scoreBox {
+      top: 50px;
+    }
+
+    .head {
+      background: black;
+      border-radius: 9px;
+      transform: scale(1.2);
+    }
+
+    .snake {
+      background: linear-gradient(#492845, #4aa333);
+      border-radius: 12px;
+    }
+
+    .food {
+      background: linear-gradient(purple, #c58181);
+      border-radius: 8px;
+    }
+
+    /* Mobile Controls */
+    .controls {
+      display: grid;
+      grid-template-columns: repeat(3, 60px);
+      grid-template-rows: repeat(2, 60px);
+      gap: 10px;
+      margin-top: 20px;
+      justify-content: center;
+    }
+
+    .controls button {
+      background: rgba(0, 0, 0, 0.6);
+      color: white;
+      font-size: 1.5rem;
+      border: none;
+      border-radius: 12px;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+
+    .controls button:active {
+      background: rgba(255, 255, 255, 0.8);
+      color: black;
+      transform: scale(0.9);
+    }
+
+    /* Arrow Button Layout */
+    .btn-up {
+      grid-column: 2;
+      grid-row: 1;
+    }
+
+    .btn-left {
+      grid-column: 1;
+      grid-row: 2;
+    }
+
+    .btn-down {
+      grid-column: 2;
+      grid-row: 2;
+    }
+
+    .btn-right {
+      grid-column: 3;
+      grid-row: 2;
+    }
+  
